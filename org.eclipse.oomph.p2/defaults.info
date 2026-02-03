@@ -1,0 +1,4 @@
+#P2 clients store their default bundle pool locations here
+#Tue Jul 08 18:10:20 IST 2025
+org.eclipse.oomph.setup.ui=C\:\\Users\\reddappa.b\\.p2\\pool
+org.eclipse.oomph.setup.ui\:agent=C\:\\Users\\reddappa.b\\.p2
